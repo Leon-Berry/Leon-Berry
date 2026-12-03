@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Berry · Data Engineering</title>
+  <desc id="desc">Three streams of events converge over a midnight-blue and teal gradient.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".55" gradientUnits="objectBoundingBox"><stop stop-color="#101a35"/><stop offset=".56" stop-color="#113447"/><stop offset="1" stop-color="#116164"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#adebe3" opacity=".19"/></pattern>
+    <clipPath id="frame"><rect width="960" height="240" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="240" fill="url(#bg)"/><rect x="430" width="530" height="240" fill="url(#grid)"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M434 46H514C571 46 565 120 642 120H755" stroke="#b7a6fa" stroke-width="3"/>
+      <path d="M475 120H755" stroke="#6ae3cf" stroke-width="3"/>
+      <path d="M420 194H520C587 194 577 120 654 120H755" stroke="#f5c98b" stroke-width="3"/>
+      <path d="M755 120H807C856 120 848 69 904 69H982M755 120H982M755 120H807C856 120 848 171 904 171H982" stroke="#75dfcc" stroke-width="2" opacity=".77"/>
+      <circle cx="755" cy="120" r="18" stroke="#8feddb" opacity=".42"/>
+    </g>
+    <g stroke="#12323e" stroke-width="3"><circle cx="501" cy="46" r="6" fill="#c9b9ff"/><circle cx="551" cy="120" r="6" fill="#7cebd5"/><circle cx="494" cy="194" r="6" fill="#ffd99e"/><circle cx="755" cy="120" r="7" fill="#afffe8"/></g>
+    <g font-family="Verdana, Arial, sans-serif">
+      <text x="50" y="65" fill="#86e5d6" font-size="15" font-weight="bold" letter-spacing="3">DATA ENGINEERING</text>
+      <text x="46" y="150" fill="#f6fdff" font-size="86" font-weight="bold" letter-spacing="-4">Berry</text>
+      <text x="51" y="194" fill="#c6dce3" font-size="21">Real-time stream processing</text>
+    </g>
+  </g>
+</svg>
