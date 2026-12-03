@@ -12,11 +12,11 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Leon-Berry&amp;theme=radical" alt="Most-used languages across my public repositories">
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Leon-Berry&amp;theme=radical" alt="Most-used languages across my public repositories"></p>
 
-<img src="https://trophy.ryglcloud.net/?username=Leon-Berry&amp;theme=radical&amp;no-frame=false&amp;no-bg=false&amp;margin-w=4&amp;rank=-C,-%3F&amp;column=-1" alt="GitHub trophies">
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=Leon-Berry&amp;theme=radical&amp;no-frame=false&amp;no-bg=false&amp;margin-w=4&amp;rank=-%3F&amp;column=-1" alt="GitHub trophies"></p>
 
-<img src="https://streak-stats.demolab.com?user=Leon-Berry&amp;theme=radical&amp;hide_border=false" alt="GitHub contribution streak">
+<p align="center"><img src="https://streak-stats.demolab.com?user=Leon-Berry&amp;theme=radical&amp;hide_border=false" alt="GitHub contribution streak"></p>
 
 </div>
 
